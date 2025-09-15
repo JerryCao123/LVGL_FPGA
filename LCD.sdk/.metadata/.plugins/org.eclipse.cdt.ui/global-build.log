@@ -1,0 +1,97 @@
+16:50:30 **** Incremental Build of configuration Debug for project lcd ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/main.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O2 -g3 -I../../lcd_bsp/ps7_cortexa9_0/include -I"E:\BaiduNetdiskDownload\FPGA\LVGL_A\LVGL\LCD.sdk\lcd\src\lvgl\GUI" -I"E:\BaiduNetdiskDownload\FPGA\LVGL_A\LVGL\LCD.sdk\lcd\src\lvgl\GUI\lvgl" -I"E:\BaiduNetdiskDownload\FPGA\LVGL_A\LVGL\LCD.sdk\lcd\src\lvgl\GUI\lvgl\src" -I"E:\BaiduNetdiskDownload\FPGA\LVGL_A\LVGL\LCD.sdk\lcd\src\lvgl\GUI\lvgl\examples\porting" -I"E:\BaiduNetdiskDownload\FPGA\LVGL_A\LVGL\LCD.sdk\lcd\src\lvgl\GUI_APP\demos" -I"E:\BaiduNetdiskDownload\FPGA\LVGL_A\LVGL\LCD.sdk\lcd\src\timer" -c -fmessage-length=0 -MT"src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'main':
+../src/main.c:92:8: warning: implicit declaration of function 'lv_port_disp_init'; did you mean 'lv_grid_init'? [-Wimplicit-function-declaration]
+        lv_port_disp_init();                /* lvgl显示接口初始化,放在lv_init()的后面 */
+        ^~~~~~~~~~~~~~~~~
+        lv_grid_init
+../src/main.c:93:8: warning: implicit declaration of function 'lv_port_indev_init'; did you mean 'lv_grid_init'? [-Wimplicit-function-declaration]
+        lv_port_indev_init();               /* lvgl输入接口初始化,放在lv_init()的后面 */
+        ^~~~~~~~~~~~~~~~~~
+        lv_grid_init
+../src/main.c:96:32: error: 'data_table' undeclared (first use in this function); did you mean 'XVtc_Enable'?
+        lv_table_set_cell_value(data_table,1,1,"1");
+                                ^~~~~~~~~~
+                                XVtc_Enable
+../src/main.c:96:32: note: each undeclared identifier is reported only once for each function it appears in
+make: *** [src/subdir.mk:23: src/main.o] Error 1
+16:51:11 **** Auto Build of configuration Debug for project lcd ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+'Building file: ../src/lvgl/GUI_APP/demos/my_gui.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O2 -g3 -I../../lcd_bsp/ps7_cortexa9_0/include -I"E:\BaiduNetdiskDownload\FPGA\LVGL_A\LVGL\LCD.sdk\lcd\src\lvgl\GUI" -I"E:\BaiduNetdiskDownload\FPGA\LVGL_A\LVGL\LCD.sdk\lcd\src\lvgl\GUI\lvgl" -I"E:\BaiduNetdiskDownload\FPGA\LVGL_A\LVGL\LCD.sdk\lcd\src\lvgl\GUI\lvgl\src" -I"E:\BaiduNetdiskDownload\FPGA\LVGL_A\LVGL\LCD.sdk\lcd\src\lvgl\GUI\lvgl\examples\porting" -I"E:\BaiduNetdiskDownload\FPGA\LVGL_A\LVGL\LCD.sdk\lcd\src\lvgl\GUI_APP\demos" -I"E:\BaiduNetdiskDownload\FPGA\LVGL_A\LVGL\LCD.sdk\lcd\src\timer" -c -fmessage-length=0 -MT"src/lvgl/GUI_APP/demos/my_gui.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -MMD -MP -MF"src/lvgl/GUI_APP/demos/my_gui.d" -MT"src/lvgl/GUI_APP/demos/my_gui.o" -o "src/lvgl/GUI_APP/demos/my_gui.o" "../src/lvgl/GUI_APP/demos/my_gui.c"
+../src/lvgl/GUI_APP/demos/my_gui.c: In function 'init_table_data':
+../src/lvgl/GUI_APP/demos/my_gui.c:36:13: warning: implicit declaration of function 'snprintf' [-Wimplicit-function-declaration]
+             snprintf(table_data[page][row][0], 32, "%d", data_idx);          // NO.
+             ^~~~~~~~
+../src/lvgl/GUI_APP/demos/my_gui.c:36:13: warning: incompatible implicit declaration of built-in function 'snprintf'
+../src/lvgl/GUI_APP/demos/my_gui.c:36:13: note: include '<stdio.h>' or provide a declaration of 'snprintf'
+../src/lvgl/GUI_APP/demos/my_gui.c: In function 'event_cb_open_win':
+../src/lvgl/GUI_APP/demos/my_gui.c:97:13: warning: implicit declaration of function 'create_window_screen' [-Wimplicit-function-declaration]
+             create_window_screen();
+             ^~~~~~~~~~~~~~~~~~~~
+../src/lvgl/GUI_APP/demos/my_gui.c:103:9: warning: implicit declaration of function 'printf' [-Wimplicit-function-declaration]
+         printf("Open setting window\n");
+         ^~~~~~
+../src/lvgl/GUI_APP/demos/my_gui.c:103:9: warning: incompatible implicit declaration of built-in function 'printf'
+../src/lvgl/GUI_APP/demos/my_gui.c:103:9: note: include '<stdio.h>' or provide a declaration of 'printf'
+../src/lvgl/GUI_APP/demos/my_gui.c: In function 'event_cb_close_win':
+../src/lvgl/GUI_APP/demos/my_gui.c:115:9: warning: incompatible implicit declaration of built-in function 'printf'
+         printf("Close setting window\n");
+         ^~~~~~
+../src/lvgl/GUI_APP/demos/my_gui.c:115:9: note: include '<stdio.h>' or provide a declaration of 'printf'
+../src/lvgl/GUI_APP/demos/my_gui.c: In function 'event_cb_play_pause':
+../src/lvgl/GUI_APP/demos/my_gui.c:138:5: warning: incompatible implicit declaration of built-in function 'printf'
+     printf("Play/Pause toggled: %s\n", flag ? "Play" : "Pause");
+     ^~~~~~
+../src/lvgl/GUI_APP/demos/my_gui.c:138:5: note: include '<stdio.h>' or provide a declaration of 'printf'
+../src/lvgl/GUI_APP/demos/my_gui.c: At top level:
+../src/lvgl/GUI_APP/demos/my_gui.c:161:6: warning: conflicting types for 'create_window_screen'
+ void create_window_screen(void)
+      ^~~~~~~~~~~~~~~~~~~~
+../src/lvgl/GUI_APP/demos/my_gui.c:97:13: note: previous implicit declaration of 'create_window_screen' was here
+             create_window_screen();
+             ^~~~~~~~~~~~~~~~~~~~
+../src/lvgl/GUI_APP/demos/my_gui.c: In function 'create_window_screen':
+../src/lvgl/GUI_APP/demos/my_gui.c:168:14: warning: unused variable 'title' [-Wunused-variable]
+    lv_obj_t *title=lv_win_add_title(win,"Setting");
+              ^~~~~
+'Finished building: ../src/lvgl/GUI_APP/demos/my_gui.c'
+' '
+'Building file: ../src/main.c'
+'Invoking: ARM v7 gcc compiler'
+arm-none-eabi-gcc -Wall -O2 -g3 -I../../lcd_bsp/ps7_cortexa9_0/include -I"E:\BaiduNetdiskDownload\FPGA\LVGL_A\LVGL\LCD.sdk\lcd\src\lvgl\GUI" -I"E:\BaiduNetdiskDownload\FPGA\LVGL_A\LVGL\LCD.sdk\lcd\src\lvgl\GUI\lvgl" -I"E:\BaiduNetdiskDownload\FPGA\LVGL_A\LVGL\LCD.sdk\lcd\src\lvgl\GUI\lvgl\src" -I"E:\BaiduNetdiskDownload\FPGA\LVGL_A\LVGL\LCD.sdk\lcd\src\lvgl\GUI\lvgl\examples\porting" -I"E:\BaiduNetdiskDownload\FPGA\LVGL_A\LVGL\LCD.sdk\lcd\src\lvgl\GUI_APP\demos" -I"E:\BaiduNetdiskDownload\FPGA\LVGL_A\LVGL\LCD.sdk\lcd\src\timer" -c -fmessage-length=0 -MT"src/main.o" -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -MMD -MP -MF"src/main.d" -MT"src/main.o" -o "src/main.o" "../src/main.c"
+../src/main.c: In function 'main':
+../src/main.c:92:8: warning: implicit declaration of function 'lv_port_disp_init'; did you mean 'lv_grid_init'? [-Wimplicit-function-declaration]
+        lv_port_disp_init();                /* lvgl显示接口初始化,放在lv_init()的后面 */
+        ^~~~~~~~~~~~~~~~~
+        lv_grid_init
+../src/main.c:93:8: warning: implicit declaration of function 'lv_port_indev_init'; did you mean 'lv_grid_init'? [-Wimplicit-function-declaration]
+        lv_port_indev_init();               /* lvgl输入接口初始化,放在lv_init()的后面 */
+        ^~~~~~~~~~~~~~~~~~
+        lv_grid_init
+'Finished building: ../src/main.c'
+' '
+'Building target: lcd.elf'
+'Invoking: ARM v7 gcc linker'
+arm-none-eabi-gcc -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard -Wl,-build-id=none -specs=Xilinx.spec -Wl,-T -Wl,../src/lscript.ld -L../../lcd_bsp/ps7_cortexa9_0/lib -o "lcd.elf"  ./src/vdma_api/vdma_api.o  ./src/timer/timer.o  ./src/lvgl/GUI_APP/demos/img1.o ./src/lvgl/GUI_APP/demos/my_gui.o ./src/lvgl/GUI_APP/demos/play.o ./src/lvgl/GUI_APP/demos/puse.o ./src/lvgl/GUI_APP/demos/setting.o ./src/lvgl/GUI_APP/demos/wave.o  ./src/lvgl/GUI/lvgl/src/widgets/lv_arc.o ./src/lvgl/GUI/lvgl/src/widgets/lv_bar.o ./src/lvgl/GUI/lvgl/src/widgets/lv_btn.o ./src/lvgl/GUI/lvgl/src/widgets/lv_btnmatrix.o ./src/lvgl/GUI/lvgl/src/widgets/lv_canvas.o ./src/lvgl/GUI/lvgl/src/widgets/lv_checkbox.o ./src/lvgl/GUI/lvgl/src/widgets/lv_dropdown.o ./src/lvgl/GUI/lvgl/src/widgets/lv_img.o ./src/lvgl/GUI/lvgl/src/widgets/lv_label.o ./src/lvgl/GUI/lvgl/src/widgets/lv_line.o ./src/lvgl/GUI/lvgl/src/widgets/lv_objx_templ.o ./src/lvgl/GUI/lvgl/src/widgets/lv_roller.o ./src/lvgl/GUI/lvgl/src/widgets/lv_slider.o ./src/lvgl/GUI/lvgl/src/widgets/lv_switch.o ./src/lvgl/GUI/lvgl/src/widgets/lv_table.o ./src/lvgl/GUI/lvgl/src/widgets/lv_textarea.o  ./src/lvgl/GUI/lvgl/src/misc/lv_anim.o ./src/lvgl/GUI/lvgl/src/misc/lv_anim_timeline.o ./src/lvgl/GUI/lvgl/src/misc/lv_area.o ./src/lvgl/GUI/lvgl/src/misc/lv_async.o ./src/lvgl/GUI/lvgl/src/misc/lv_bidi.o ./src/lvgl/GUI/lvgl/src/misc/lv_color.o ./src/lvgl/GUI/lvgl/src/misc/lv_fs.o ./src/lvgl/GUI/lvgl/src/misc/lv_gc.o ./src/lvgl/GUI/lvgl/src/misc/lv_ll.o ./src/lvgl/GUI/lvgl/src/misc/lv_log.o ./src/lvgl/GUI/lvgl/src/misc/lv_lru.o ./src/lvgl/GUI/lvgl/src/misc/lv_math.o ./src/lvgl/GUI/lvgl/src/misc/lv_mem.o ./src/lvgl/GUI/lvgl/src/misc/lv_printf.o ./src/lvgl/GUI/lvgl/src/misc/lv_style.o ./src/lvgl/GUI/lvgl/src/misc/lv_style_gen.o ./src/lvgl/GUI/lvgl/src/misc/lv_templ.o ./src/lvgl/GUI/lvgl/src/misc/lv_timer.o ./src/lvgl/GUI/lvgl/src/misc/lv_tlsf.o ./src/lvgl/GUI/lvgl/src/misc/lv_txt.o ./src/lvgl/GUI/lvgl/src/misc/lv_txt_ap.o ./src/lvgl/GUI/lvgl/src/misc/lv_utils.o  ./src/lvgl/GUI/lvgl/src/hal/lv_hal_disp.o ./src/lvgl/GUI/lvgl/src/hal/lv_hal_indev.o ./src/lvgl/GUI/lvgl/src/hal/lv_hal_tick.o  ./src/lvgl/GUI/lvgl/src/font/lv_font.o ./src/lvgl/GUI/lvgl/src/font/lv_font_dejavu_16_persian_hebrew.o ./src/lvgl/GUI/lvgl/src/font/lv_font_fmt_txt.o ./src/lvgl/GUI/lvgl/src/font/lv_font_loader.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_10.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_12.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_12_subpx.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_14.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_16.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_18.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_20.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_22.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_24.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_26.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_28.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_28_compressed.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_30.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_32.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_34.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_36.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_38.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_40.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_42.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_44.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_46.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_48.o ./src/lvgl/GUI/lvgl/src/font/lv_font_montserrat_8.o ./src/lvgl/GUI/lvgl/src/font/lv_font_simsun_16_cjk.o ./src/lvgl/GUI/lvgl/src/font/lv_font_unscii_16.o ./src/lvgl/GUI/lvgl/src/font/lv_font_unscii_8.o  ./src/lvgl/GUI/lvgl/src/extra/widgets/win/lv_win.o  ./src/lvgl/GUI/lvgl/src/extra/widgets/tileview/lv_tileview.o  ./src/lvgl/GUI/lvgl/src/extra/widgets/tabview/lv_tabview.o  ./src/lvgl/GUI/lvgl/src/extra/widgets/spinner/lv_spinner.o  ./src/lvgl/GUI/lvgl/src/extra/widgets/spinbox/lv_spinbox.o  ./src/lvgl/GUI/lvgl/src/extra/widgets/span/lv_span.o  ./src/lvgl/GUI/lvgl/src/extra/widgets/msgbox/lv_msgbox.o  ./src/lvgl/GUI/lvgl/src/extra/widgets/meter/lv_meter.o  ./src/lvgl/GUI/lvgl/src/extra/widgets/menu/lv_menu.o  ./src/lvgl/GUI/lvgl/src/extra/widgets/list/lv_list.o  ./src/lvgl/GUI/lvgl/src/extra/widgets/led/lv_led.o  ./src/lvgl/GUI/lvgl/src/extra/widgets/keyboard/lv_keyboard.o  ./src/lvgl/GUI/lvgl/src/extra/widgets/imgbtn/lv_imgbtn.o  ./src/lvgl/GUI/lvgl/src/extra/widgets/colorwheel/lv_colorwheel.o  ./src/lvgl/GUI/lvgl/src/extra/widgets/chart/lv_chart.o  ./src/lvgl/GUI/lvgl/src/extra/widgets/calendar/lv_calendar.o ./src/lvgl/GUI/lvgl/src/extra/widgets/calendar/lv_calendar_header_arrow.o ./src/lvgl/GUI/lvgl/src/extra/widgets/calendar/lv_calendar_header_dropdown.o  ./src/lvgl/GUI/lvgl/src/extra/widgets/animimg/lv_animimg.o  ./src/lvgl/GUI/lvgl/src/extra/themes/mono/lv_theme_mono.o  ./src/lvgl/GUI/lvgl/src/extra/themes/default/lv_theme_default.o  ./src/lvgl/GUI/lvgl/src/extra/themes/basic/lv_theme_basic.o  ./src/lvgl/GUI/lvgl/src/extra/others/snapshot/lv_snapshot.o  ./src/lvgl/GUI/lvgl/src/extra/others/msg/lv_msg.o  ./src/lvgl/GUI/lvgl/src/extra/others/monkey/lv_monkey.o  ./src/lvgl/GUI/lvgl/src/extra/others/imgfont/lv_imgfont.o  ./src/lvgl/GUI/lvgl/src/extra/others/ime/lv_ime_pinyin.o  ./src/lvgl/GUI/lvgl/src/extra/others/gridnav/lv_gridnav.o  ./src/lvgl/GUI/lvgl/src/extra/others/fragment/lv_fragment.o ./src/lvgl/GUI/lvgl/src/extra/others/fragment/lv_fragment_manager.o  ./src/lvgl/GUI/lvgl/src/extra/libs/sjpg/lv_sjpg.o ./src/lvgl/GUI/lvgl/src/extra/libs/sjpg/tjpgd.o  ./src/lvgl/GUI/lvgl/src/extra/libs/rlottie/lv_rlottie.o  ./src/lvgl/GUI/lvgl/src/extra/libs/qrcode/lv_qrcode.o ./src/lvgl/GUI/lvgl/src/extra/libs/qrcode/qrcodegen.o  ./src/lvgl/GUI/lvgl/src/extra/libs/png/lodepng.o ./src/lvgl/GUI/lvgl/src/extra/libs/png/lv_png.o  ./src/lvgl/GUI/lvgl/src/extra/libs/gif/gifdec.o ./src/lvgl/GUI/lvgl/src/extra/libs/gif/lv_gif.o  ./src/lvgl/GUI/lvgl/src/extra/libs/fsdrv/lv_fs_fatfs.o ./src/lvgl/GUI/lvgl/src/extra/libs/fsdrv/lv_fs_posix.o ./src/lvgl/GUI/lvgl/src/extra/libs/fsdrv/lv_fs_stdio.o ./src/lvgl/GUI/lvgl/src/extra/libs/fsdrv/lv_fs_win32.o  ./src/lvgl/GUI/lvgl/src/extra/libs/freetype/lv_freetype.o  ./src/lvgl/GUI/lvgl/src/extra/libs/ffmpeg/lv_ffmpeg.o  ./src/lvgl/GUI/lvgl/src/extra/libs/bmp/lv_bmp.o  ./src/lvgl/GUI/lvgl/src/extra/layouts/grid/lv_grid.o  ./src/lvgl/GUI/lvgl/src/extra/layouts/flex/lv_flex.o  ./src/lvgl/GUI/lvgl/src/extra/lv_extra.o  ./src/lvgl/GUI/lvgl/src/draw/swm341_dma2d/lv_gpu_swm341_dma2d.o  ./src/lvgl/GUI/lvgl/src/draw/sw/lv_draw_sw.o ./src/lvgl/GUI/lvgl/src/draw/sw/lv_draw_sw_arc.o ./src/lvgl/GUI/lvgl/src/draw/sw/lv_draw_sw_blend.o ./src/lvgl/GUI/lvgl/src/draw/sw/lv_draw_sw_dither.o ./src/lvgl/GUI/lvgl/src/draw/sw/lv_draw_sw_gradient.o ./src/lvgl/GUI/lvgl/src/draw/sw/lv_draw_sw_img.o ./src/lvgl/GUI/lvgl/src/draw/sw/lv_draw_sw_layer.o ./src/lvgl/GUI/lvgl/src/draw/sw/lv_draw_sw_letter.o ./src/lvgl/GUI/lvgl/src/draw/sw/lv_draw_sw_line.o ./src/lvgl/GUI/lvgl/src/draw/sw/lv_draw_sw_polygon.o ./src/lvgl/GUI/lvgl/src/draw/sw/lv_draw_sw_rect.o ./src/lvgl/GUI/lvgl/src/draw/sw/lv_draw_sw_transform.o  ./src/lvgl/GUI/lvgl/src/draw/stm32_dma2d/lv_gpu_stm32_dma2d.o  ./src/lvgl/GUI/lvgl/src/draw/sdl/lv_draw_sdl.o ./src/lvgl/GUI/lvgl/src/draw/sdl/lv_draw_sdl_arc.o ./src/lvgl/GUI/lvgl/src/draw/sdl/lv_draw_sdl_bg.o ./src/lvgl/GUI/lvgl/src/draw/sdl/lv_draw_sdl_composite.o ./src/lvgl/GUI/lvgl/src/draw/sdl/lv_draw_sdl_img.o ./src/lvgl/GUI/lvgl/src/draw/sdl/lv_draw_sdl_label.o ./src/lvgl/GUI/lvgl/src/draw/sdl/lv_draw_sdl_layer.o ./src/lvgl/GUI/lvgl/src/draw/sdl/lv_draw_sdl_line.o ./src/lvgl/GUI/lvgl/src/draw/sdl/lv_draw_sdl_mask.o ./src/lvgl/GUI/lvgl/src/draw/sdl/lv_draw_sdl_polygon.o ./src/lvgl/GUI/lvgl/src/draw/sdl/lv_draw_sdl_rect.o ./src/lvgl/GUI/lvgl/src/draw/sdl/lv_draw_sdl_stack_blur.o ./src/lvgl/GUI/lvgl/src/draw/sdl/lv_draw_sdl_texture_cache.o ./src/lvgl/GUI/lvgl/src/draw/sdl/lv_draw_sdl_utils.o  ./src/lvgl/GUI/lvgl/src/draw/renesas/lv_gpu_d2_draw_label.o ./src/lvgl/GUI/lvgl/src/draw/renesas/lv_gpu_d2_ra6m3.o  ./src/lvgl/GUI/lvgl/src/draw/nxp/vglite/lv_draw_vglite.o ./src/lvgl/GUI/lvgl/src/draw/nxp/vglite/lv_draw_vglite_arc.o ./src/lvgl/GUI/lvgl/src/draw/nxp/vglite/lv_draw_vglite_blend.o ./src/lvgl/GUI/lvgl/src/draw/nxp/vglite/lv_draw_vglite_line.o ./src/lvgl/GUI/lvgl/src/draw/nxp/vglite/lv_draw_vglite_rect.o ./src/lvgl/GUI/lvgl/src/draw/nxp/vglite/lv_vglite_buf.o ./src/lvgl/GUI/lvgl/src/draw/nxp/vglite/lv_vglite_utils.o  ./src/lvgl/GUI/lvgl/src/draw/nxp/pxp/lv_draw_pxp.o ./src/lvgl/GUI/lvgl/src/draw/nxp/pxp/lv_draw_pxp_blend.o ./src/lvgl/GUI/lvgl/src/draw/nxp/pxp/lv_gpu_nxp_pxp.o ./src/lvgl/GUI/lvgl/src/draw/nxp/pxp/lv_gpu_nxp_pxp_osa.o  ./src/lvgl/GUI/lvgl/src/draw/arm2d/lv_gpu_arm2d.o  ./src/lvgl/GUI/lvgl/src/draw/lv_draw.o ./src/lvgl/GUI/lvgl/src/draw/lv_draw_arc.o ./src/lvgl/GUI/lvgl/src/draw/lv_draw_img.o ./src/lvgl/GUI/lvgl/src/draw/lv_draw_label.o ./src/lvgl/GUI/lvgl/src/draw/lv_draw_layer.o ./src/lvgl/GUI/lvgl/src/draw/lv_draw_line.o ./src/lvgl/GUI/lvgl/src/draw/lv_draw_mask.o ./src/lvgl/GUI/lvgl/src/draw/lv_draw_rect.o ./src/lvgl/GUI/lvgl/src/draw/lv_draw_transform.o ./src/lvgl/GUI/lvgl/src/draw/lv_draw_triangle.o ./src/lvgl/GUI/lvgl/src/draw/lv_img_buf.o ./src/lvgl/GUI/lvgl/src/draw/lv_img_cache.o ./src/lvgl/GUI/lvgl/src/draw/lv_img_decoder.o  ./src/lvgl/GUI/lvgl/src/core/lv_disp.o ./src/lvgl/GUI/lvgl/src/core/lv_event.o ./src/lvgl/GUI/lvgl/src/core/lv_group.o ./src/lvgl/GUI/lvgl/src/core/lv_indev.o ./src/lvgl/GUI/lvgl/src/core/lv_indev_scroll.o ./src/lvgl/GUI/lvgl/src/core/lv_obj.o ./src/lvgl/GUI/lvgl/src/core/lv_obj_class.o ./src/lvgl/GUI/lvgl/src/core/lv_obj_draw.o ./src/lvgl/GUI/lvgl/src/core/lv_obj_pos.o ./src/lvgl/GUI/lvgl/src/core/lv_obj_scroll.o ./src/lvgl/GUI/lvgl/src/core/lv_obj_style.o ./src/lvgl/GUI/lvgl/src/core/lv_obj_style_gen.o ./src/lvgl/GUI/lvgl/src/core/lv_obj_tree.o ./src/lvgl/GUI/lvgl/src/core/lv_refr.o ./src/lvgl/GUI/lvgl/src/core/lv_theme.o  ./src/lvgl/GUI/lvgl/examples/porting/lv_port_disp_template.o ./src/lvgl/GUI/lvgl/examples/porting/lv_port_fs_template.o ./src/lvgl/GUI/lvgl/examples/porting/lv_port_indev_template.o  ./src/emio_iic_cfg/emio_iic_cfg.o  ./src/dynclk/dynclk.o  ./src/display_ctrl/display_ctrl.o  ./src/TOUCH/ft5206.o ./src/TOUCH/gt9147.o ./src/TOUCH/gt9271.o ./src/TOUCH/myiic.o ./src/TOUCH/touch.o  ./src/APP/delay.o  ./src/main.o   -Wl,--start-group,-lxil,-lgcc,-lc,--end-group
+'Finished building target: lcd.elf'
+' '
+'Invoking: ARM v7 Print Size'
+arm-none-eabi-size lcd.elf  |tee "lcd.elf.size"
+   text	   data	    bss	    dec	    hex	filename
+ 681648	   3736	1710464	2395848	 248ec8	lcd.elf
+'Finished building: lcd.elf.size'
+' '
+16:51:26 **** Incremental Build of configuration Debug for project lcd ****
+make pre-build main-build 
+a9-linaro-pre-build-step
+' '
+make: Nothing to be done for 'main-build'.

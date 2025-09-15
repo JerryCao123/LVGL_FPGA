@@ -1,0 +1,16 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Sat Sep 13 11:20:24 2025
+# Process ID: 12888
+# Current directory: E:/BaiduNetdiskDownload/FPGA/LVGL_A/LVGL
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent2664 E:\BaiduNetdiskDownload\FPGA\LVGL_A\LVGL\LCD.xpr
+# Log file: E:/BaiduNetdiskDownload/FPGA/LVGL_A/LVGL/vivado.log
+# Journal file: E:/BaiduNetdiskDownload/FPGA/LVGL_A/LVGL\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project E:/BaiduNetdiskDownload/FPGA/LVGL_A/LVGL/LCD.xpr
+update_compile_order -fileset sources_1
+launch_sdk -workspace E:/BaiduNetdiskDownload/FPGA/LVGL_A/LVGL/LCD.sdk -hwspec E:/BaiduNetdiskDownload/FPGA/LVGL_A/LVGL/LCD.sdk/system_wrapper.hdf
+open_bd_design {E:/BaiduNetdiskDownload/FPGA/LVGL_A/LVGL/LCD.srcs/sources_1/bd/system/system.bd}

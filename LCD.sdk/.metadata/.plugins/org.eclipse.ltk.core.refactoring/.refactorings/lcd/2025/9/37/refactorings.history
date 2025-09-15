@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;lcd/src/lvgl/GUI_APP/demos/puse .c&apos; to &apos;puse.c&apos;" description="Rename resource &apos;puse .c&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/lvgl/GUI_APP/demos/puse .c" name="puse.c" stamp="1757496842615" updateReferences="true"/>
+</session>

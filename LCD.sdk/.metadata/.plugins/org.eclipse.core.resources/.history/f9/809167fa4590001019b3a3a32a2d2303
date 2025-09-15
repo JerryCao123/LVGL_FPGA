@@ -1,0 +1,16 @@
+/*
+ * play.h
+ *
+ *  Created on: 2025年9月13日
+ *      Author: DELL
+ */
+
+#ifndef SRC_LVGL_GUI_APP_DEMOS_PLAY_H_
+#define SRC_LVGL_GUI_APP_DEMOS_PLAY_H_
+#include "lvgl.h"
+
+// 用extern声明变量（告诉编译器：这些变量在其他地方定义）
+const LV_ATTRIBUTE_MEM_ALIGN LV_ATTRIBUTE_LARGE_CONST LV_ATTRIBUTE_IMG_PLAY uint8_t play_map[];
+const lv_img_dsc_t play;
+
+#endif /* SRC_LVGL_GUI_APP_DEMOS_PLAY_H_ */

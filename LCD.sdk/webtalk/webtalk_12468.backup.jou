@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Webtalk v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# 
+# Start of session at: Sat Aug 16 09:25:31 2025
+# Process ID: 12468
+# Current directory: E:/BaiduNetdiskDownload/FPGA/LCD/LCD.sdk/webtalk
+# Command line: wbtcv.exe -mode batch -source sdk_webtalk.tcl
+# Log file: E:/BaiduNetdiskDownload/FPGA/LCD/LCD.sdk/webtalk/webtalk.log
+# Journal file: E:/BaiduNetdiskDownload/FPGA/LCD/LCD.sdk/webtalk\webtalk.jou
+#-----------------------------------------------------------
+source sdk_webtalk.tcl

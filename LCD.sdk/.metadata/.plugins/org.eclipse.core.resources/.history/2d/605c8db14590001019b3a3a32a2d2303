@@ -1,0 +1,10 @@
+#ifndef _MY_GUI_H
+#define _MY_GUI_H
+#include "play.c"
+extern const LV_ATTRIBUTE_MEM_ALIGN LV_ATTRIBUTE_LARGE_CONST LV_ATTRIBUTE_IMG_PLAY uint8_t play_map[];
+extern const lv_img_dsc_t play;
+
+void my_gui(void);
+
+
+#endif // _MY_GUI_H
